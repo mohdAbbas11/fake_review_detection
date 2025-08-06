@@ -1,0 +1,21 @@
+category,rating,text_,label
+Electronics,5,"This smartphone is absolutely amazing! Great camera quality and battery life.",1
+Electronics,5,"BEST PHONE EVER!!! 5 STARS!!! PERFECT!!! MUST BUY!!!",0
+Beauty,4,"Love this lipstick! Great color and stays on all day.",1
+Beauty,1,"TERRIBLE PRODUCT!!! WASTE OF MONEY!!! SCAM!!!",0
+Home,4,"Perfect coffee table for my living room. Good quality wood.",1
+Home,5,"INCREDIBLE FURNITURE!!! CHANGED MY LIFE!!! AMAZING!!!",0
+Books,5,"Excellent novel, couldn't put it down. Great storytelling.",1
+Books,1,"WORST BOOK EVER!!! BORING!!! DON'T READ!!!",0
+Clothing,3,"Decent shirt, fits okay but nothing special.",1
+Clothing,5,"PERFECT SHIRT!!! BEST QUALITY!!! AMAZING FIT!!!",0
+Sports,4,"Great running shoes, comfortable and durable.",1
+Sports,1,"HORRIBLE SHOES!!! BROKE AFTER ONE DAY!!! SCAM!!!",0
+Electronics,2,"Phone works okay but battery drains quickly.",1
+Electronics,5,"OUTSTANDING DEVICE!!! PERFECT!!! NO FLAWS!!!",0
+Beauty,4,"Nice foundation, good coverage and blends well.",1
+Beauty,5,"AMAZING MAKEUP!!! FLAWLESS!!! LIFE CHANGING!!!",0
+Home,3,"Basic lamp, does the job but design could be better.",1
+Home,1,"TERRIBLE LAMP!!! BROKE IMMEDIATELY!!! FAKE!!!",0
+Books,4,"Informative textbook with clear explanations.",1
+Books,5,"BEST BOOK EVER!!! PERFECT!!! MUST READ!!!",0
